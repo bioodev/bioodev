@@ -1,15 +1,57 @@
+### Hola 👋 Soy Enrique Fernández
 
-
-### Hello 👋
-I'm Enrique Fernandez✨. 
-I am a sociologist 🔎 and musician🎵.
-I am dedicated to creating web pages for clients 🖥️. 
-I enjoy learning and developing applications with Javascript, Node, React and Nextjs 👨🏽‍💻️.
+💻 Desarrollador y líder de equipo web en DoZimple
+<br>🔎 Sociólogo · 🎵 Músico
 
 ---
 
-📄 Portfolio:
-- https://bioodev-blog.vercel.app/
+Me interesan tanto las personas que tienen el problema como la tecnología que lo resuelve. Primero entiendo qué se necesita de verdad; después planifico, diseño la arquitectura y elijo las herramientas según el contexto. Me apoyo en agentes de IA, pero el criterio lo pongo yo.
 
-💬 Contact
-- https://www.linkedin.com/in/enrique-fernandez-mora-cl369/
+En DoZimple lidero el equipo de desarrollo web y de aplicaciones. Construyo sitios corporativos, aplicaciones web y herramientas, y cada vez más agentes de IA, servidores MCP y skills.
+
+Además tengo muchos proyectos propios, porque sigo lo que me da curiosidad y aprendo al construirlos: herramientas de terminal, buscadores y diccionarios, servidores para agentes de IA, aplicaciones de audio y música, recursos para la educación y trabajos con datos y memoria.
+
+He visto evolucionar internet y aprendí metiendo mano: editando, mejorando, estudiando y armando mis propias cosas. De ahí viene mi gusto por el software libre y el código abierto.
+
+También he hecho talleres en colegios e instituciones artísticas sobre tecnología para crear música y audiovisual.
+
+Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y disfrutar al crear. Por eso programo, y por eso hago música.
+
+## 🚀 Algunos proyectos
+
+- [mkdocx](https://github.com/bioodev/mkdocx): genera documentos Word desde Markdown y plantillas.
+- [go-ecosystem](https://github.com/bioodev/go-ecosystem): índice del ecosistema Go, con actividad y señales de riesgo.
+- [La tumba de los perros](https://motri-tumba-de-los-perros-live.vercel.app): mi música, en un reproductor web.
+
+## 🛠️ Tecnologías
+
+`JavaScript` `TypeScript` `Python` `Go` `Bun` `Hono` `Astro` `React` `Angular` `NestJS` `Markdown` `SQLite` `PostgreSQL` `Google Cloud` `Cloudflare` `AWS`
+
+## 📄 Portafolio
+
+[bioodev-blog.vercel.app](https://bioodev-blog.vercel.app/): trabajos hasta 2023. En 2027 llega mi nuevo blog.
+
+## 💬 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/enrique-fernandez-mora-cl369/)
+
+---
+
+<details>
+<summary><strong>English</strong></summary>
+
+**Developer, web team lead at DoZimple, and sociologist.**
+
+I care as much about the people who have the problem as about the technology that solves it. First I figure out what is really needed; then I plan, design the architecture and pick the tools for the context. I lean on AI agents, but the judgement is mine.
+
+At DoZimple I lead the web and application development team. I build corporate websites, web applications and tools, and more and more AI agents, MCP servers and skills.
+
+I also have many projects of my own, because I follow my curiosity and learn by building them: command line tools, search engines and dictionaries, servers for AI agents, audio and music apps, educational resources, and work with data and memory.
+
+I've watched the internet evolve, and I learned by getting my hands dirty: editing, improving, studying and putting my own things together. That's where my taste for free and open source software comes from.
+
+I've also run workshops at schools and arts institutions on technology for music and audiovisual creation.
+
+What drives me is sharing what I learn, making technology that serves people and enjoying the act of creating. That's why I code, and why I make music.
+
+</details>
