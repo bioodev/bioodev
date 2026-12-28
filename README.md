@@ -45,7 +45,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 |---|---|---|
 | [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido) | Aprender aves de Chile por su foto y su canto | [demo](https://aves-a-ojo-y-oido.netlify.app) |
 | [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena) | Los discos que recomendaron las listas de 2026 | [demo](https://almanaque-musica-chilena.netlify.app) |
-| [Cartones de bingo](https://github.com/bioodev/bingo-cards-generator) | Cartones para imprimir, de 3x3 a 8x8, generados en el navegador | [demo](https://bingo-bioodev.netlify.app) |
+| [Cartones de bingo](https://github.com/bioodev/bingo-cards-generator) | Cartones para imprimir, de 3x3 a 8x8, en la web o como app de escritorio | [demo](https://bingo-bioodev.netlify.app) |
 | [Komikan](https://github.com/bioodev/asymetry-games) | Juego mapuche de caza asimétrica | [jugar](https://asymetrygames.netlify.app) |
 | La tumba de los perros | Mi música | [escuchar](https://motri-tumba-de-los-perros-live.vercel.app) |
 
