@@ -35,6 +35,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 |---|---|---|
 | [trama](https://github.com/bioodev/trama) | Diagramas y organizadores gráficos desde texto | [demo](https://trama-diagramas.netlify.app) |
 | [Canvas MD](https://github.com/bioodev/markdown-model-canvas) | Lienzos de negocio desde Markdown | [demo](https://markdown-model-canvas.vercel.app) |
+| [JSON Viewer](https://github.com/bioodev/json-viewer) | Ver y reparar JSON en el navegador | [demo](https://json-viewer-bioodev.netlify.app) |
 | [storyboard-letra](https://github.com/bioodev/storyboard-letra) | Guion visual de una canción | [demo](https://storyboard-letra.netlify.app) |
 | [go-ecosystem](https://github.com/bioodev/go-ecosystem) | Índice del ecosistema Go, con señales de riesgo | [demo](https://go-ecosystem.netlify.app) |
 
