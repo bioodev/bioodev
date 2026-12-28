@@ -23,6 +23,8 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 - [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos.
 - [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli): mensajería cifrada (XMPP y OMEMO) para que un agente de IA me avise y lea mis respuestas.
 - [trama](https://github.com/bioodev/trama): diagramas y organizadores gráficos desde texto, con [demo en línea](https://trama-diagramas.netlify.app).
+- [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido): juego para aprender aves de Chile por su foto y su canto, con [demo en línea](https://aves-a-ojo-y-oido.netlify.app).
+- [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena): qué discos recomendaron las listas de 2026, con [demo en línea](https://almanaque-musica-chilena.netlify.app).
 - [Komikan](https://github.com/bioodev/asymetry-games): juego mapuche de caza asimétrica, contra la IA o de a dos en el navegador, con [demo en línea](https://asymetrygames.netlify.app).
 - [go-ecosystem](https://github.com/bioodev/go-ecosystem): índice del ecosistema Go, con actividad y señales de riesgo.
 - [La tumba de los perros](https://motri-tumba-de-los-perros-live.vercel.app): mi música, en un reproductor web.
