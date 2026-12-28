@@ -20,7 +20,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 ## 🚀 Algunos proyectos
 
 - [mkdocx](https://github.com/bioodev/mkdocx): genera documentos Word desde Markdown y plantillas.
-- [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos.
+- [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos. CLI disponible en [npm](https://www.npmjs.com/package/onedrop).
 - [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli): mensajería cifrada (XMPP y OMEMO) para que un agente de IA me avise y lea mis respuestas.
 - [trama](https://github.com/bioodev/trama): diagramas y organizadores gráficos desde texto, con [demo en línea](https://trama-diagramas.netlify.app).
 - [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido): juego para aprender aves de Chile por su foto y su canto, con [demo en línea](https://aves-a-ojo-y-oido.netlify.app).
