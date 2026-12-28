@@ -27,6 +27,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 | [onedrop](https://github.com/bioodev/onedrop) | Envío de archivos con enlaces que se destruyen al descargarlos | [npm](https://www.npmjs.com/package/onedrop) |
 | [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada entre un agente de IA y yo |  |
 | [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador | [npm](https://www.npmjs.com/package/mermaid-pele) |
+| [ytmd](https://github.com/bioodev/ytmd) | Videos de YouTube a Markdown, transcritos en tu equipo |  |
 
 **Aplicaciones web**
 
