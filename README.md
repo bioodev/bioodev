@@ -19,18 +19,32 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 
 ## 🚀 Algunos proyectos
 
-- [mkdocx](https://github.com/bioodev/mkdocx): genera documentos Word desde Markdown y plantillas.
-- [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos. CLI disponible en [npm](https://www.npmjs.com/package/onedrop).
-- [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli): mensajería cifrada (XMPP y OMEMO) para que un agente de IA me avise y lea mis respuestas.
-- [trama](https://github.com/bioodev/trama): diagramas y organizadores gráficos desde texto, con [demo en línea](https://trama-diagramas.netlify.app).
-- [mermaid-pele](https://github.com/bioodev/mermaid-pele): diagramas Mermaid a SVG sin navegador, desde la terminal o desde un agente de IA por MCP. Disponible en [npm](https://www.npmjs.com/package/mermaid-pele).
-- [storyboard-letra](https://github.com/bioodev/storyboard-letra): guion visual de una canción, con cada frase de la letra y sus imágenes en orden de montaje, con [demo en línea](https://storyboard-letra.netlify.app).
-- [Canvas MD](https://github.com/bioodev/markdown-model-canvas): Business Model Canvas y Lean Canvas desde Markdown, con enlaces compartibles y una skill para agentes, con [demo en línea](https://markdown-model-canvas.vercel.app).
-- [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido): juego para aprender aves de Chile por su foto y su canto, con [demo en línea](https://aves-a-ojo-y-oido.netlify.app).
-- [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena): qué discos recomendaron las listas de 2026, con [demo en línea](https://almanaque-musica-chilena.netlify.app).
-- [Komikan](https://github.com/bioodev/asymetry-games): juego mapuche de caza asimétrica, contra la IA o de a dos en el navegador, con [demo en línea](https://asymetrygames.netlify.app).
-- [go-ecosystem](https://github.com/bioodev/go-ecosystem): índice del ecosistema Go, con actividad y señales de riesgo.
-- [La tumba de los perros](https://motri-tumba-de-los-perros-live.vercel.app): mi música, en un reproductor web.
+**Herramientas para agentes y terminal**
+
+| Proyecto | Qué hace | Probar |
+|---|---|---|
+| [mkdocx](https://github.com/bioodev/mkdocx) | Documentos Word desde Markdown y plantillas |  |
+| [onedrop](https://github.com/bioodev/onedrop) | Envío de archivos con enlaces que se destruyen al descargarlos | [npm](https://www.npmjs.com/package/onedrop) |
+| [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada entre un agente de IA y yo |  |
+| [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador | [npm](https://www.npmjs.com/package/mermaid-pele) |
+
+**Aplicaciones web**
+
+| Proyecto | Qué hace | Probar |
+|---|---|---|
+| [trama](https://github.com/bioodev/trama) | Diagramas y organizadores gráficos desde texto | [demo](https://trama-diagramas.netlify.app) |
+| [Canvas MD](https://github.com/bioodev/markdown-model-canvas) | Lienzos de negocio desde Markdown | [demo](https://markdown-model-canvas.vercel.app) |
+| [storyboard-letra](https://github.com/bioodev/storyboard-letra) | Guion visual de una canción | [demo](https://storyboard-letra.netlify.app) |
+| [go-ecosystem](https://github.com/bioodev/go-ecosystem) | Índice del ecosistema Go, con señales de riesgo | [demo](https://go-ecosystem.netlify.app) |
+
+**Cultura, música y juegos**
+
+| Proyecto | Qué hace | Probar |
+|---|---|---|
+| [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido) | Aprender aves de Chile por su foto y su canto | [demo](https://aves-a-ojo-y-oido.netlify.app) |
+| [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena) | Los discos que recomendaron las listas de 2026 | [demo](https://almanaque-musica-chilena.netlify.app) |
+| [Komikan](https://github.com/bioodev/asymetry-games) | Juego mapuche de caza asimétrica | [jugar](https://asymetrygames.netlify.app) |
+| La tumba de los perros | Mi música | [escuchar](https://motri-tumba-de-los-perros-live.vercel.app) |
 
 ## 🛠️ Tecnologías
 
