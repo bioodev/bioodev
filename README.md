@@ -20,6 +20,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 ## 🚀 Algunos proyectos
 
 - [mkdocx](https://github.com/bioodev/mkdocx): genera documentos Word desde Markdown y plantillas.
+- [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos.
 - [go-ecosystem](https://github.com/bioodev/go-ecosystem): índice del ecosistema Go, con actividad y señales de riesgo.
 - [La tumba de los perros](https://motri-tumba-de-los-perros-live.vercel.app): mi música, en un reproductor web.
 
