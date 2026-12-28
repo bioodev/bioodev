@@ -21,6 +21,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 
 - [mkdocx](https://github.com/bioodev/mkdocx): genera documentos Word desde Markdown y plantillas.
 - [onedrop](https://github.com/bioodev/onedrop): envío de archivos autoalojado, con enlaces que se destruyen al descargarlos.
+- [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli): mensajería cifrada (XMPP y OMEMO) para que un agente de IA me avise y lea mis respuestas.
 - [trama](https://github.com/bioodev/trama): diagramas y organizadores gráficos desde texto, con [demo en línea](https://trama-diagramas.netlify.app).
 - [Komikan](https://github.com/bioodev/asymetry-games): juego mapuche de caza asimétrica, contra la IA o de a dos en el navegador, con [demo en línea](https://asymetrygames.netlify.app).
 - [go-ecosystem](https://github.com/bioodev/go-ecosystem): índice del ecosistema Go, con actividad y señales de riesgo.
