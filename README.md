@@ -50,7 +50,12 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 
 ## 🛠️ Tecnologías
 
-`JavaScript` `TypeScript` `Python` `Go` `Bun` `Hono` `Astro` `React` `Angular` `NestJS` `Markdown` `SQLite` `PostgreSQL` `Google Cloud` `Cloudflare` `AWS`
+**Agentes e IA:** `MCP` `LangGraph` `Skills para agentes` `whisper.cpp`
+<br>**Lenguajes:** `TypeScript` `JavaScript` `Python` `Go`
+<br>**Web:** `React` `Angular` `Astro` `Vite` `Tailwind CSS`
+<br>**Backend:** `NestJS` `Hono` `Bun`
+<br>**Datos:** `SQLite` `PostgreSQL`
+<br>**Nube:** `Docker` `Google Cloud` `Cloudflare` `AWS` `Netlify` `Vercel`
 
 ## 📄 Portafolio
 
