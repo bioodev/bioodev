@@ -28,6 +28,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 | [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada entre un agente de IA y yo |  |
 | [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador | [npm](https://www.npmjs.com/package/mermaid-pele) |
 | [ytmd](https://github.com/bioodev/ytmd) | Videos de YouTube a Markdown, transcritos en tu equipo |  |
+| [AgentSites](https://github.com/bioodev/agentsites) | Servidor propio para que agentes de IA publiquen sitios |  |
 
 **Aplicaciones web**
 
