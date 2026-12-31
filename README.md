@@ -24,17 +24,21 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 | Proyecto | Qué hace | Probar |
 |---|---|---|
 | [mkdocx](https://github.com/bioodev/mkdocx) | Documentos Word desde Markdown y plantillas |  |
+| [vela-mcp](https://github.com/bioodev/vela-mcp) | Gráficos financieros para agentes: intérprete de Pine Script, indicadores, dibujos y operaciones |  |
 | [onedrop](https://github.com/bioodev/onedrop) | Envío de archivos con enlaces que se destruyen al descargarlos | [npm](https://www.npmjs.com/package/onedrop) |
 | [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada entre un agente de IA y yo |  |
 | [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador | [npm](https://www.npmjs.com/package/mermaid-pele) |
 | [ytmd](https://github.com/bioodev/ytmd) | Videos de YouTube a Markdown, transcritos en tu equipo |  |
 | [AgentSites](https://github.com/bioodev/agentsites) | Servidor propio para que agentes de IA publiquen sitios |  |
+| [doppel-cli](https://github.com/bioodev/doppel-cli) | Varias cuentas de GitHub/GitLab en un equipo, con identidades SSH y git por perfil | [release](https://github.com/bioodev/doppel-cli/releases) |
 
 **Aplicaciones web**
 
 | Proyecto | Qué hace | Probar |
 |---|---|---|
 | [trama](https://github.com/bioodev/trama) | Diagramas y organizadores gráficos desde texto | [demo](https://trama-diagramas.netlify.app) |
+| [npm Scout](https://github.com/bioodev/npm-scout) | Comparar paquetes npm con datos: descargas, tamaño, salud y tendencias | [demo](https://npm-scout.netlify.app) |
+| [Sello Libre](https://github.com/bioodev/sello-libre) | Plataforma para netlabels: catálogo, artistas y reproductor sobre Cloudflare | [demo](https://netlabel-web-astro.pages.dev) |
 | [Canvas MD](https://github.com/bioodev/markdown-model-canvas) | Lienzos de negocio desde Markdown | [demo](https://markdown-model-canvas.vercel.app) |
 | [JSON Viewer](https://github.com/bioodev/json-viewer) | Ver y reparar JSON en el navegador | [demo](https://json-viewer-bioodev.netlify.app) |
 | [storyboard-letra](https://github.com/bioodev/storyboard-letra) | Guion visual de una canción | [demo](https://storyboard-letra.netlify.app) |
@@ -45,6 +49,7 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 | Proyecto | Qué hace | Probar |
 |---|---|---|
 | [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido) | Aprender aves de Chile por su foto y su canto | [demo](https://aves-a-ojo-y-oido.netlify.app) |
+| [Kinmaya](https://github.com/bioodev/kinmaya) | Calendario maya: Tzolk'in, Haab', Cuenta Larga y carta natal | [demo](https://kinmaya.netlify.app) |
 | [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena) | Los discos que recomendaron las listas de 2026 | [demo](https://almanaque-musica-chilena.netlify.app) |
 | [Cartones de bingo](https://github.com/bioodev/bingo-cards-generator) | Cartones para imprimir, de 3x3 a 8x8, en la web o como app de escritorio | [demo](https://bingo-bioodev.netlify.app) |
 | [Komikan](https://github.com/bioodev/asymetry-games) | Juego mapuche de caza asimétrica | [jugar](https://asymetrygames.netlify.app) |
