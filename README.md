@@ -21,40 +21,40 @@ Me mueve compartir lo que aprendo, hacer tecnología que sirva a las personas y 
 
 **Herramientas para agentes y terminal**
 
-| Proyecto | Qué hace | Probar |
-|---|---|---|
-| [mkdocx](https://github.com/bioodev/mkdocx) | Documentos Word desde Markdown y plantillas |  |
-| [vela-mcp](https://github.com/bioodev/vela-mcp) | Gráficos financieros para agentes: intérprete de Pine Script, indicadores, dibujos y operaciones |  |
-| [onedrop](https://github.com/bioodev/onedrop) | Envío de archivos con enlaces que se destruyen al descargarlos | [npm](https://www.npmjs.com/package/onedrop) |
-| [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada entre un agente de IA y yo |  |
-| [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador | [npm](https://www.npmjs.com/package/mermaid-pele) |
-| [ytmd](https://github.com/bioodev/ytmd) | Videos de YouTube a Markdown, transcritos en tu equipo |  |
-| [ddg-cli](https://github.com/bioodev/ddg-cli) | Búsqueda en DuckDuckGo desde la terminal, para personas y agentes (fork mejorado) | [release](https://github.com/bioodev/ddg-cli/releases) |
-| [AgentSites](https://github.com/bioodev/agentsites) | Servidor propio para que agentes de IA publiquen sitios |  |
-| [doppel-cli](https://github.com/bioodev/doppel-cli) | Varias cuentas de GitHub/GitLab en un equipo, con identidades SSH y git por perfil | [release](https://github.com/bioodev/doppel-cli/releases) |
+| Proyecto | Qué hace | Hecho con | Instalar |
+|---|---|---|---|
+| [mkdocx](https://github.com/bioodev/mkdocx) | Documentos Word desde Markdown y plantillas, sin Word ni LibreOffice | Go | [![release](https://img.shields.io/github/v/release/bioodev/mkdocx?label=release&style=flat-square)](https://github.com/bioodev/mkdocx/releases/latest) · [skill](https://skills.sh/bioodev/mkdocx) |
+| [ddg-cli](https://github.com/bioodev/ddg-cli) | Búsqueda en DuckDuckGo desde la terminal, para personas y agentes (fork mejorado) | Go | [![release](https://img.shields.io/github/v/release/bioodev/ddg-cli?label=release&style=flat-square)](https://github.com/bioodev/ddg-cli/releases/latest) · [instalador](https://github.com/bioodev/ddg-cli#instalación) |
+| [onedrop](https://github.com/bioodev/onedrop) | Envío de archivos con enlaces que se destruyen al descargarlos | Go | [![release](https://img.shields.io/github/v/release/bioodev/onedrop?label=release&style=flat-square)](https://github.com/bioodev/onedrop/releases/latest) [![npm](https://img.shields.io/npm/v/onedrop?style=flat-square)](https://www.npmjs.com/package/onedrop) |
+| [mermaid-pele](https://github.com/bioodev/mermaid-pele) | Diagramas Mermaid a SVG sin navegador, con CLI y servidor MCP | JavaScript · MCP | [![release](https://img.shields.io/github/v/release/bioodev/mermaid-pele?label=release&style=flat-square)](https://github.com/bioodev/mermaid-pele/releases/latest) [![npm](https://img.shields.io/npm/v/mermaid-pele?style=flat-square)](https://www.npmjs.com/package/mermaid-pele) |
+| [xmpp-agent-cli](https://github.com/bioodev/xmpp-agent-cli) | Mensajería cifrada (OMEMO) entre un agente de IA y yo | TypeScript · Bun | [![release](https://img.shields.io/github/v/release/bioodev/xmpp-agent-cli?label=release&style=flat-square)](https://github.com/bioodev/xmpp-agent-cli/releases/latest) |
+| [doppel-cli](https://github.com/bioodev/doppel-cli) | Varias cuentas de GitHub/GitLab en un equipo, con identidades SSH y git por perfil | TypeScript · Bun | [![release](https://img.shields.io/github/v/release/bioodev/doppel-cli?label=release&style=flat-square)](https://github.com/bioodev/doppel-cli/releases/latest) |
+| [vela-mcp](https://github.com/bioodev/vela-mcp) | Gráficos financieros para agentes: intérprete de Pine Script, indicadores, dibujos y operaciones | TypeScript · MCP · Hono | código |
+| [ytmd](https://github.com/bioodev/ytmd) | Videos de YouTube a Markdown, transcritos en tu equipo | Python · whisper.cpp | código |
+| [AgentSites](https://github.com/bioodev/agentsites) | Servidor propio para que agentes de IA publiquen sitios | Go | código |
 
 **Aplicaciones web**
 
-| Proyecto | Qué hace | Probar |
-|---|---|---|
-| [trama](https://github.com/bioodev/trama) | Diagramas y organizadores gráficos desde texto | [demo](https://trama-diagramas.netlify.app) |
-| [npm Scout](https://github.com/bioodev/npm-scout) | Comparar paquetes npm con datos: descargas, tamaño, salud y tendencias | [demo](https://npm-scout.netlify.app) |
-| [Sello Libre](https://github.com/bioodev/sello-libre) | Plataforma para netlabels: catálogo, artistas y reproductor sobre Cloudflare | [demo](https://netlabel-web-astro.pages.dev) |
-| [Canvas MD](https://github.com/bioodev/markdown-model-canvas) | Lienzos de negocio desde Markdown | [demo](https://markdown-model-canvas.vercel.app) |
-| [JSON Viewer](https://github.com/bioodev/json-viewer) | Ver y reparar JSON en el navegador | [demo](https://json-viewer-bioodev.netlify.app) |
-| [storyboard-letra](https://github.com/bioodev/storyboard-letra) | Guion visual de una canción | [demo](https://storyboard-letra.netlify.app) |
-| [go-ecosystem](https://github.com/bioodev/go-ecosystem) | Índice del ecosistema Go, con señales de riesgo | [demo](https://go-ecosystem.netlify.app) |
+| Proyecto | Qué hace | Hecho con | Probar |
+|---|---|---|---|
+| [trama](https://github.com/bioodev/trama) | Diagramas y organizadores gráficos desde texto | JavaScript | [demo](https://trama-diagramas.netlify.app) |
+| [npm Scout](https://github.com/bioodev/npm-scout) | Comparar paquetes npm con datos: descargas, tamaño, salud y tendencias | Astro · React · Tailwind | [demo](https://npm-scout.netlify.app) |
+| [Sello Libre](https://github.com/bioodev/sello-libre) | Plataforma para netlabels: catálogo, artistas y reproductor | Astro · React · Hono · Cloudflare D1 y R2 | [demo](https://netlabel-web-astro.pages.dev) |
+| [Canvas MD](https://github.com/bioodev/markdown-model-canvas) | Lienzos de negocio desde Markdown | React · Vite · TypeScript | [demo](https://markdown-model-canvas.vercel.app) |
+| [JSON Viewer](https://github.com/bioodev/json-viewer) | Ver y reparar JSON en el navegador | JavaScript | [demo](https://json-viewer-bioodev.netlify.app) |
+| [storyboard-letra](https://github.com/bioodev/storyboard-letra) | Guion visual de una canción | JavaScript | [demo](https://storyboard-letra.netlify.app) |
+| [go-ecosystem](https://github.com/bioodev/go-ecosystem) | Índice del ecosistema Go, con señales de riesgo | Python · JavaScript | [demo](https://go-ecosystem.netlify.app) |
 
 **Cultura, música y juegos**
 
-| Proyecto | Qué hace | Probar |
-|---|---|---|
-| [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido) | Aprender aves de Chile por su foto y su canto | [demo](https://aves-a-ojo-y-oido.netlify.app) |
-| [Kinmaya](https://github.com/bioodev/kinmaya) | Calendario maya: Tzolk'in, Haab', Cuenta Larga y carta natal | [demo](https://kinmaya.netlify.app) |
-| [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena) | Los discos que recomendaron las listas de 2026 | [demo](https://almanaque-musica-chilena.netlify.app) |
-| [Cartones de bingo](https://github.com/bioodev/bingo-cards-generator) | Cartones para imprimir, de 3x3 a 8x8, en la web o como app de escritorio | [demo](https://bingo-bioodev.netlify.app) |
-| [Komikan](https://github.com/bioodev/asymetry-games) | Juego mapuche de caza asimétrica | [jugar](https://asymetrygames.netlify.app) |
-| La tumba de los perros | Mi música | [escuchar](https://motri-tumba-de-los-perros-live.vercel.app) |
+| Proyecto | Qué hace | Hecho con | Probar |
+|---|---|---|---|
+| [Aves: a ojo y oído](https://github.com/bioodev/aves-a-ojo-y-oido) | Aprender aves de Chile por su foto y su canto | JavaScript | [demo](https://aves-a-ojo-y-oido.netlify.app) |
+| [Kinmaya](https://github.com/bioodev/kinmaya) | Calendario maya: Tzolk'in, Haab', Cuenta Larga y carta natal | TypeScript | [demo](https://kinmaya.netlify.app) |
+| [Almanaque de música chilena](https://github.com/bioodev/almanaque-musica-chilena) | Los discos que recomendaron las listas de 2026 | JavaScript | [demo](https://almanaque-musica-chilena.netlify.app) |
+| [Cartones de bingo](https://github.com/bioodev/bingo-cards-generator) | Cartones para imprimir, de 3x3 a 8x8, en la web o como app de escritorio | JavaScript | [demo](https://bingo-bioodev.netlify.app) |
+| [Komikan](https://github.com/bioodev/asymetry-games) | Juego mapuche de caza asimétrica | JavaScript | [jugar](https://asymetrygames.netlify.app) |
+| La tumba de los perros | Mi música | | [escuchar](https://motri-tumba-de-los-perros-live.vercel.app) |
 
 ## 🛠️ Tecnologías
 
